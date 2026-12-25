@@ -53,6 +53,11 @@ MaterialApp(
 Standard Material widgets (chips, sliders, buttons, sheets, dialogs) follow the theme. Colors are in `SlTone`,
 spacing in `SlGap`.
 
+## App icons
+
+`icons/` holds the icon of every app as SVG, written by `tool/icons.py`: ink line work on the dark ground with one
+part in the accent. They are not covered by the license.
+
 ## Checks
 
 `flutter test` checks that text has a contrast of at least 4.5 on every surface in both brightnesses, and that

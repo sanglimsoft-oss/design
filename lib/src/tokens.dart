@@ -1,7 +1,7 @@
 import 'package:flutter/widgets.dart';
 
 /// Spacing steps used between and inside elements.
-abstract final class Gap {
+abstract final class SlGap {
   static const double xs = 4;
   static const double s = 8;
   static const double m = 16;
@@ -10,8 +10,8 @@ abstract final class Gap {
 }
 
 /// Corners of tiles, panels and the dock.
-const double cornerRadius = 16;
-const BorderRadius corners = BorderRadius.all(Radius.circular(cornerRadius));
+const double slRadius = 16;
+const BorderRadius slCorners = BorderRadius.all(Radius.circular(slRadius));
 
 /// Smallest height of a button that carries an action.
 const double controlHeight = 48;
@@ -20,7 +20,7 @@ const double controlHeight = 48;
 ///
 /// A chosen element swaps [ink] and [ground]. [accent] marks progress only, so
 /// it never competes with the content of an app.
-enum Tone {
+enum SlTone {
   dark(
     ground: Color(0xFF101113),
     panel: Color(0xFF1E2023),
@@ -40,7 +40,7 @@ enum Tone {
     accent: Color(0xFF7A5F2A),
   );
 
-  const Tone({
+  const SlTone({
     required this.ground,
     required this.panel,
     required this.raised,
@@ -50,7 +50,7 @@ enum Tone {
     required this.accent,
   });
 
-  factory Tone.of(Brightness brightness) =>
+  factory SlTone.of(Brightness brightness) =>
       brightness == Brightness.dark ? dark : light;
 
   final Color ground;

@@ -18,7 +18,7 @@ dependencies:
   sanglimsoft_design:
     git:
       url: https://github.com/sanglimsoft-oss/design.git
-      ref: v1.0.0
+      ref: v1.1.0
 ```
 
 ```dart
@@ -43,15 +43,15 @@ MaterialApp(
 
 | Widget | For |
 |---|---|
-| `Tile`, `tileGrid` | Something to choose or open, with an icon or a number |
+| `SlTile`, `tileGrid` | Something to choose or open, with an icon or a number |
 | `HeroNumber` | The one number a screen is about |
 | `RingGauge` | Progress around that number |
 | `ActionDock` | The main action at the bottom, and what it acts on |
 | `ActionDot` | The round action button |
 | `AboutTiles` | Source, contact and license rows of a settings screen (English and Korean) |
 
-Standard Material widgets (chips, sliders, buttons, sheets, dialogs) follow the theme. Colors are in `Tone`,
-spacing in `Gap`.
+Standard Material widgets (chips, sliders, buttons, sheets, dialogs) follow the theme. Colors are in `SlTone`,
+spacing in `SlGap`.
 
 ## Checks
 

@@ -5,7 +5,7 @@ import 'tokens.dart';
 /// The colors every app shares. `primary` is the ink itself, and `tertiary`
 /// is the one accent.
 ColorScheme sanglimScheme(Brightness brightness) {
-  final t = Tone.of(brightness);
+  final t = SlTone.of(brightness);
   return ColorScheme.fromSeed(
     seedColor: const Color(0xFF808080),
     brightness: brightness,
@@ -40,7 +40,7 @@ ColorScheme sanglimScheme(Brightness brightness) {
 /// The theme every app uses.
 ThemeData sanglimTheme(Brightness brightness) {
   final c = sanglimScheme(brightness);
-  const shape = RoundedRectangleBorder(borderRadius: corners);
+  const shape = RoundedRectangleBorder(borderRadius: slCorners);
   const pill = StadiumBorder();
   const button = ButtonStyle(
     shape: WidgetStatePropertyAll(pill),
@@ -106,7 +106,7 @@ ThemeData sanglimTheme(Brightness brightness) {
       shape: pill,
     ),
     inputDecorationTheme: const InputDecorationTheme(
-      border: OutlineInputBorder(borderRadius: corners),
+      border: OutlineInputBorder(borderRadius: slCorners),
     ),
     navigationBarTheme: NavigationBarThemeData(
       elevation: 0,

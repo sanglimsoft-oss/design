@@ -63,7 +63,7 @@ void main() {
           ),
           SizedBox(
             height: 90,
-            child: Tile(
+            child: SlTile(
               label: 'Rain',
               icon: Icons.umbrella,
               selected: true,
@@ -80,8 +80,8 @@ void main() {
         .text
         .style
         ?.color;
-    expect(color('On'), Tone.dark.ground);
-    expect(color('Rain'), Tone.dark.ground);
+    expect(color('On'), SlTone.dark.ground);
+    expect(color('Rain'), SlTone.dark.ground);
   });
 
   for (final brightness in Brightness.values) {
@@ -105,13 +105,13 @@ void main() {
               SliverGrid(
                 gridDelegate: tileGrid(context, captions: true),
                 delegate: SliverChildListDelegate([
-                  Tile(
+                  SlTile(
                     label: 'A long label for a tile',
                     value: '1,234,567',
                     caption: 'and a long caption',
                     onTap: () {},
                   ),
-                  Tile(label: 'Fan', icon: Icons.air, onTap: () {}),
+                  SlTile(label: 'Fan', icon: Icons.air, onTap: () {}),
                 ]),
               ),
               SliverToBoxAdapter(

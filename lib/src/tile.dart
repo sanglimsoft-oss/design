@@ -3,8 +3,8 @@ import 'package:flutter/material.dart';
 import 'tokens.dart';
 
 /// A block to choose or open. The chosen one swaps ink and ground.
-class Tile extends StatelessWidget {
-  const Tile({
+class SlTile extends StatelessWidget {
+  const SlTile({
     super.key,
     required this.label,
     this.icon,
@@ -36,7 +36,7 @@ class Tile extends StatelessWidget {
       selected: selected,
       child: Material(
         color: selected ? c.primary : c.surfaceContainer,
-        borderRadius: corners,
+        borderRadius: slCorners,
         clipBehavior: Clip.antiAlias,
         child: InkWell(
           onTap: onTap,
@@ -98,6 +98,6 @@ SliverGridDelegate tileGrid(BuildContext context, {bool captions = false}) =>
       maxCrossAxisExtent: 220,
       mainAxisExtent:
           60 + MediaQuery.textScalerOf(context).scale(captions ? 46 : 28),
-      mainAxisSpacing: Gap.s,
-      crossAxisSpacing: Gap.s,
+      mainAxisSpacing: SlGap.s,
+      crossAxisSpacing: SlGap.s,
     );

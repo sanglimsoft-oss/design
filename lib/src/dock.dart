@@ -26,10 +26,10 @@ class ActionDock extends StatelessWidget {
     final theme = Theme.of(context);
     return SafeArea(
       top: false,
-      minimum: const EdgeInsets.fromLTRB(Gap.m, Gap.s, Gap.m, Gap.m),
+      minimum: const EdgeInsets.fromLTRB(SlGap.m, SlGap.s, SlGap.m, SlGap.m),
       child: Material(
         color: theme.colorScheme.surfaceContainer,
-        borderRadius: corners,
+        borderRadius: slCorners,
         clipBehavior: Clip.antiAlias,
         child: InkWell(
           onTap: onTap,

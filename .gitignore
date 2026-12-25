@@ -1,0 +1,13 @@
+.dart_tool/
+build/
+coverage/
+pubspec.lock
+*.iml
+.idea/
+.DS_Store
+.flutter-plugins-dependencies
+
+# Local notes
+CLAUDE.md
+AGENTS.md
+STATUS.md
